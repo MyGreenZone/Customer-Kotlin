@@ -75,7 +75,3 @@ dependencies {
     implementation("com.github.magneto3572:Magotp:1.0.5")
 
 }
-
-tasks.named("preBuild") {
-    dependsOn(rootProject.tasks.named("startApi"))
-}
